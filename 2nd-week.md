@@ -47,4 +47,6 @@
 
 # その他
 
-out キーワードを使う場面は Physics.RayCast(), LineCast(), BoxCast(), BoxCastAll(), SphereCast() 等のレイキャスト系関数、int.TryParse() 等の TryParse() でよく使う。他には [TryGetComponent](https://www.google.com/search?q=TryGetComponent) という関数もあります。
+out キーワードを使う場面は Physics.RayCast(), LineCast(), BoxCast(), BoxCastAll(), SphereCast() 等のレイキャスト系関数、int.TryParse() 等の TryParse() でよく使う。
+
+他には [TryGetComponent](https://www.google.com/search?q=TryGetComponent) という関数もあります。
