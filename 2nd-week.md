@@ -11,6 +11,7 @@
   - 2.2.1 データ型の分類 - 値型、参照型 
   - 3.2.1 値型／参照型による代入
   - 7.6.6 出力引数（out キーワード）
+- [in／out／refパラメーター修飾子の違いとは？［C#］](https://www.atmarkit.co.jp/ait/articles/1804/25/news021.html)
 
 # 教材をセットアップする
 
@@ -43,3 +44,7 @@
    - 左クリックした時の爆発が「レーザーと障害物が当たった座標」で起こるように修正せよ
    - Tank オブジェクトにアタッチされている TankController4_2 スクリプトコンポーネントのみを修正すること
    - ヒントは TankController4_2 のコメントを参照すること
+
+# その他
+
+out キーワードを使う場面は Physics.RayCast(), LineCast(), BoxCast(), BoxCastAll(), SphereCast() 等のレイキャスト系関数、int.TryParse() 等の TryParse() でよく使う。他には [TryGetComponent](https://www.google.com/search?q=TryGetComponent) という関数もあります。
