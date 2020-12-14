@@ -34,7 +34,7 @@
       - arrayA, arrayB の要素を全て出力し、配列が値型か参照型か検討せよ
       - arrayB に別の配列を代入せよ（例: { 101, 102, 103 }
       - arrayA, arrayB の要素を全て出力し、配列が値型か参照型か検討せよ
-2. Function05 を参考に float.TryParse() 関数を使うコードを書け
+2. Function07 を参考に float.TryParse() 関数を使うコードを書け
 3. シーン "4-2 Reference" では Plane を左クリックすると各 Plane の Pivot に RedCube オブジェクトが移動するが、これに「右クリックしたらクリックした位置に RedCube オブジェクトが移動する」機能を追加せよ
    - Reference.Update() を修正して実現すること
    - Ray がコライダーに当たった座標は [RaycastHit.point プロパティ](https://docs.unity3d.com/ja/2019.4/ScriptReference/RaycastHit-point.html) (Vector3) に格納されている
