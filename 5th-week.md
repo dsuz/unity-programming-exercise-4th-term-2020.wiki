@@ -21,6 +21,6 @@
 
 # 課題 2
 
-1. [5th_week_exercise.zip](https://github.com/dsuz/unity-programming-exercise-4th-term-2020/raw/master/Visual Studio Projects/5th_week_exercise.zip) をダウンロードして展開し、.sln ファイルを Visual Studio 2019 で開く
+1. [5th_week_exercise.zip](https://github.com/dsuz/unity-programming-exercise-4th-term-2020/raw/master/Visual%20Studio%20Projects/5th_week_exercise.zip) をダウンロードして展開し、.sln ファイルを Visual Studio 2019 で開く
 2. プログラム内に課題の内容が書いてあるので、その問題文に沿ってプログラムを完成させよ
    - Exercise43, Exercise44 関数のコメントが問題文となります
