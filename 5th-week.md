@@ -6,7 +6,7 @@
   - 敵を倒したらスコアを追加する
   - 敵が一回攻撃しても倒されないようにする（敵にライフを持たせ、攻撃したらライフを減らす）
 
-# 課題
+# 課題 1
 
 [[3rd week]] で作業したゲームに対して、以下の機能を追加せよ。
 
@@ -18,3 +18,9 @@
 敵にライフゲージを持たせる。ライフゲージは攻撃するまでは表示しない。攻撃が当たった時、ライフが残っていたらライフの残量を表すライフゲーを敵キャラクターの頭上に表示する。
 
 参考: [unity hp ゲージ](https://www.google.com/search?q=unity+hp+%E3%82%B2%E3%83%BC%E3%82%B8)
+
+# 課題 2
+
+1. [5th_week_exercise.zip](https://github.com/dsuz/unity-programming-exercise-4th-term-2020/raw/master/Visual Studio Projects/5th_week_exercise.zip) をダウンロードして展開し、.sln ファイルを Visual Studio 2019 で開く
+2. プログラム内に課題の内容が書いてあるので、その問題文に沿ってプログラムを完成させよ
+   - Exercise43, Exercise44 関数のコメントが問題文となります
