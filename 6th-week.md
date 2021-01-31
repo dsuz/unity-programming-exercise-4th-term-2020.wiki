@@ -4,6 +4,10 @@
 
 - Interface の継承、および関数の実装を使ったゲームプログラミング
 
+# 参考資料
+
+- 独習 C# - 8.3.3 インターフェイス
+
 # 教材をセットアップする
 
 1. [6th_week_exercise.unitypackage](https://github.com/dsuz/unity-programming-exercise-4th-term-2020/raw/master/Unity%20Packages/6th_week_exercise.unitypackage) をダウンロードして Unity のプロジェクトにインポートする
