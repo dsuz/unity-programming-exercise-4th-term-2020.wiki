@@ -7,13 +7,10 @@
 
 # 教材をセットアップする
 
-1. 今回の教材では以下のアセットを使っているので、プロジェクトに入っていなければ追加する
-   - 3D モデルのアセット [Lowpoly ninja](https://assetstore.unity.com/packages/3d/characters/humanoids/lowpoly-ninja-157942) 
-   - フォントのアセット [Free Pixel Font - Thaleah](https://assetstore.unity.com/packages/2d/fonts/free-pixel-font-thaleah-140059)
-2. [ex1_exercise.unitypackage](https://github.com/dsuz/unity-programming-exercise-4th-term-2020/raw/master/Unity%20Packages/ex1_exercise.unitypackage) をダウンロードして Unity のプロジェクトにインポートする
-3. インポートしたシーン Assets/_4_ex1_FileIO 以下に今回のアセットがインポートされています
+1. [ex1_exercise.unitypackage](https://github.com/dsuz/unity-programming-exercise-4th-term-2020/raw/master/Unity%20Packages/ex1_exercise.unitypackage) をダウンロードして Unity のプロジェクトにインポートする
+2. インポートしたシーン Assets/_4_ex1_FileIO 以下に今回のアセットがインポートされています
 
-# 参照と用語
+# 参考資料と用語
 
 ファイル入出力については『独習 C#』- 「5.4 ファイルの操作」を参照してください。ただし以下の用語は "Unity として" 重要です。
 
