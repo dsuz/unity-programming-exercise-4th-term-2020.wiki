@@ -37,18 +37,17 @@
 
 ```
 NullReferenceException: Object reference not set to an instance of an object
-GameManager.Start () (at Assets/_4_7_TroubleShooting/GameManager.cs:64)
+GameManager.Start () (at Assets/_4_7_TroubleShooting/GameManage
 ```
 
-また、ライフが 0 になった時に以下のエラーが記録される。
+また、攻撃を受ける度に以下のエラーが記録される。
 
 ```
 NullReferenceException: Object reference not set to an instance of an object
-GameManager.Gameover () (at Assets/_4_7_TroubleShooting/GameManager.cs:85)
-GameManager.Hit () (at Assets/_4_7_TroubleShooting/GameManager.cs:141)
+GameManager.Hit () (at Assets/_4_7_TroubleShooting/GameManager.cs:129)
 UnityEngine.Events.InvokableCall.Invoke () (at <a4546799a4ab426788e4204c69507924>:0)
 UnityEngine.Events.UnityEvent.Invoke () (at <a4546799a4ab426788e4204c69507924>:0)
-GunEnemyController.Update () (at Assets/_4_7_TroubleShooting/GunEnemyController.cs:82)
+GunEnemyController.Update () (at Assets/_4_7_TroubleShooting/GunEnemyController.cs:79)
 ```
 
 この問題を調べて、エラーが起きないように、かつそこに書かれた処理が意図した通りに動くように修正せよ。また、何が原因なのか、どのように修正したのか説明せよ。
